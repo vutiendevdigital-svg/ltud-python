@@ -1,0 +1,13 @@
+# Môi trường Python và bộ nhớ đệm
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Cấu hình riêng và tệp hệ điều hành
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
