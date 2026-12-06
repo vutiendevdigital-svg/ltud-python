@@ -1,0 +1,5 @@
+tuoi_a = int(input("Tuổi A: "))
+tuoi_b = int(input("Tuổi B: "))
+print("A lớn hơn:", tuoi_a > tuoi_b)
+print("A nhỏ hơn:", tuoi_a < tuoi_b)
+print("Bằng tuổi:", tuoi_a == tuoi_b)
