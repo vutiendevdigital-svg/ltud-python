@@ -1,0 +1,16 @@
+print("****")
+print("****")
+print("****")
+print("****")
+#Tam Giác Vuông
+print()
+print("*")
+print("**")
+print("***")
+print("****")
+#Thêm chữ P 
+print("****")
+print("*  *")
+print("****")
+print("*")
+print("*")
